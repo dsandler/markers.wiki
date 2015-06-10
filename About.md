@@ -7,7 +7,7 @@ Sample app demonstrating use of Android touch APIs for pressure-sensitive drawin
 
 ## Notes & Tutorials
 
-  * PoorMansLayers — how to simulate layered illustrations
-  * DeviceSupport — notes and issues with specific devices
-  * FAQ — other things you might want to know
-  * PrivacyPolicy
+  * [[PoorMansLayers]] — how to simulate layered illustrations
+  * [[DeviceSupport]] — notes and issues with specific devices
+  * [[FAQ]] — other things you might want to know
+  * [[PrivacyPolicy]]
